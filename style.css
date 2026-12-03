@@ -1,0 +1,11 @@
+#stcg-settings .inline-drawer-content { padding: 8px 0; }
+#stcg-settings .checkbox_label { margin: 8px 0; gap: 8px; align-items: flex-start; }
+#stcg-settings input[type="checkbox"] { flex-shrink: 0; margin-top: 3px; }
+#stcg-settings small { display: block; opacity: .8; line-height: 1.65; margin: 10px 0; }
+#stcg-settings #stcg-status { font-weight: 600; }
+#stcg-settings #stcg-notice { margin: 12px 0; padding: 12px; border: 1px solid #b98b36; border-radius: 8px; background: rgba(185,139,54,.1); line-height: 1.6; }
+#stcg-settings #stcg-notice[hidden] { display: none; }
+#stcg-settings #stcg-file { overflow-wrap: anywhere; font-weight: 600; margin-top: 6px; }
+#stcg-settings .stcg-buttons { display: flex; flex-wrap: wrap; gap: 8px; }
+#stcg-settings .stcg-buttons button { width: auto; white-space: normal; margin: 0; }
+body.stcg-busy :is(#select_chat_div .select_chat_block, #rm_print_characters_block .character_select, #rm_print_characters_block .group_select) { opacity: .55; cursor: progress; }

@@ -1,0 +1,12 @@
+{
+    "display_name": "채팅 보호 · Chat Guard",
+    "loading_order": -100,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "Y님 · ChatGPT",
+    "version": "0.1.0",
+    "homePage": "",
+    "auto_update": false
+}
